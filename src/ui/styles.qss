@@ -1,0 +1,31 @@
+QWidget { color: #eff4fa; font-family: "Inter", "Segoe UI", "DejaVu Sans", sans-serif; font-size: 13px; }
+QMainWindow, QDialog { background: #0b1523; }
+QLabel { background: transparent; }
+QFrame#sidebar { background: #101c2c; border-right: 1px solid #293b50; }
+QFrame#panel, QFrame#controlStrip { background: #101e30; border: 1px solid #2b3c50; border-radius: 10px; }
+QLabel#title { font-size: 28px; font-weight: 700; }
+QLabel#brand { font-size: 24px; font-weight: 700; }
+QLabel#section { font-size: 16px; font-weight: 600; }
+QLabel#brandSmall, QLabel#eyebrow { color: #78c9db; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+QLabel#muted { color: #a6b9cd; font-size: 12px; }
+QLabel#cardTitle { color: #ccd9e7; font-weight: 600; }
+QLabel#metric { font-size: 31px; font-weight: 700; }
+QLabel[tone="red"], QLabel#red { color: #ff8088; }
+QLabel[tone="green"] { color: #60dfb4; }
+QLabel[tone="yellow"] { color: #f8cc6a; }
+QLabel[tone="cyan"], QLabel#clock { color: #7cdff0; }
+QLabel#sourceBadge { background: #193145; color: #ace6ed; border: 1px solid #35576b; border-radius: 7px; padding: 6px 10px; font-weight: 600; }
+QLabel#stateLine { padding: 8px 1px; color: #c3d2e3; }
+QPushButton, QComboBox, QSpinBox, QDoubleSpinBox { background: #192b40; border: 1px solid #354a62; border-radius: 6px; padding: 7px 10px; }
+QPushButton { font-weight: 600; }
+QPushButton:hover, QComboBox:hover { background: #233b54; border-color: #6693a9; }
+QPushButton:disabled { color: #72869a; background: #152234; }
+QPushButton#primary { background: #80dfeb; color: #082331; border-color: #80dfeb; padding: 8px 22px; }
+QPushButton#primary:disabled { background: #32485a; color: #cad6e3; border-color: #32485a; }
+QPushButton#nav { text-align: left; border: 1px solid transparent; background: transparent; padding: 10px 8px; color: #aebfd0; }
+QPushButton#nav:hover { background: #18283b; }
+QPushButton#nav:checked { background: #19374b; color: #a3edfa; border-color: #2a5164; }
+QTableWidget, QAbstractItemView { background: #101e30; alternate-background-color: #142539; gridline-color: #293e54; selection-background-color: #245369; }
+QHeaderView::section { color: #c2d9e4; background: #1a3045; padding: 8px; border: 0; }
+QToolTip { color: #ffffff; background: #23374c; }
+
